@@ -1,0 +1,37 @@
+// Main Layout
+// app\layout.tsx
+//
+// The ROOT layout: the only place <html> and <body> belong.
+// The navbar lives in app/pages/layout.tsx so the birthday home page
+// stays full screen without it.
+
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Rinsley Singleton",
+  description: "Make work and other stuff.",
+};
+
+// Next.js handles the viewport meta tag through this export
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover", // enables safe-area insets on notched phones
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en">
+      {/* The page scrolls normally (smoother on phones than a fixed-height
+          scroll box). <main> stretches to fill at least the whole screen. */}
+      <body className="flex min-h-dvh flex-col antialiased">
+        <main className="flex flex-1 flex-col">{children}</main>
+      </body>
+    </html>
+  );
+}

@@ -1,0 +1,22 @@
+NEXT JS: 0.1.0
+npx create-next-app@latest
+
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/chongobongo/tyson729.git
+git push -u origin main
+
+Hard Restart:
+  rm -rf .next
+  npm run dev
+
+  RADIX UI:
+    npm i radix-ui
+
+CLASS VARIANCE AUTHORITY: https://cva.style/docs
+    npm i class-variance-authority
+
+TAILWIND MERGE: https://www.npmjs.com/package/tailwind-merge
+    npm i tailwind-merge

@@ -1,0 +1,8 @@
+RADIX UI:
+    npm i radix-ui
+
+CLASS VARIANCE AUTHORITY: https://cva.style/docs
+    npm i class-variance-authority
+
+TAILWIND MERGE: https://www.npmjs.com/package/tailwind-merge
+    npm i tailwind-merge
