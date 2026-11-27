@@ -24,3 +24,25 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Site-wide fonts. These are in the base layer, so a Tailwind font
+   class on a specific element can still override them.
+   - Every heading (h1-h6) uses Spicy Rice.
+   - Every paragraph and list item uses Noto Sans. */
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-spicy-rice), Arial, Helvetica, sans-serif;
+    font-weight: 400; /* Spicy Rice only comes in one weight */
+    letter-spacing: 0.04em; /* a little extra space between letters for readability */
+  }
+
+  p,
+  li {
+    font-family: var(--font-noto-sans), Arial, Helvetica, sans-serif;
+  }
+}

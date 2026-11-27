@@ -7,6 +7,7 @@
 
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { notoSans, spicyRice } from "./fonts";
 
 export const metadata: Metadata = {
   title: "Rinsley Singleton",
@@ -26,7 +27,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${notoSans.variable} ${spicyRice.variable}`}>
       {/* The page scrolls normally (smoother on phones than a fixed-height
           scroll box). <main> stretches to fill at least the whole screen. */}
       <body className="flex min-h-dvh flex-col antialiased">
