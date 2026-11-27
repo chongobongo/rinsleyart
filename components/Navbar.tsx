@@ -20,7 +20,7 @@ const linkClass =
           />
         </Link>
 
-        <ul className="flex items-center gap-4 text-sm text-emerald-100 sm:gap-6 lg:gap-8 lg:text-base">
+        <ul className="flex items-center gap-6 text-base font-bold tracking-wide text-emerald-100 sm:gap-10 sm:text-lg lg:gap-14 lg:text-xl">
           <li><Link href="/pages/about" className={linkClass}>About</Link></li>
           <li><Link href="/pages/folio" className={linkClass}>Portfolio</Link></li>
         </ul>

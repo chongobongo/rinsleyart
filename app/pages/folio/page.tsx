@@ -1,7 +1,7 @@
 // Folio Page
 // app/pages/folio/page.tsx
 
-import Image from "next/image";
+import FolioGallery, { type Artwork } from "@/components/FolioGallery";
 
 import rin1 from "@/images/rin-1.jpg";
 import rin2 from "@/images/rin-2.jpg";
@@ -11,10 +11,11 @@ import rin5 from "@/images/rin-5.jpg";
 import rin6 from "@/images/rin-6.jpg";
 import rin7 from "@/images/rin-7.jpg";
 
-// Add new artwork here — the grid picks it up automatically.
+// Add new artwork here — the grid and the full-size viewer pick it up
+// automatically.
 // Change any title or alt text whenever you like.
 // "alt" describes the picture for people using screen readers.
-const artworks = [
+const artworks: Artwork[] = [
   {
     src: rin1,
     title: "Playing Cards",
@@ -100,28 +101,8 @@ export default function FolioPage() {
         </span>
       </h1>
 
-      {/* 2 columns on phones, 3 on tablets, 4 on laptops and up */}
-      <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4">
-        {artworks.map((art, i) => (
-          <li key={art.title}>
-            <figure>
-              {/* object-contain shows each whole piece without cropping;
-                  wide pieces get a soft frame above and below */}
-              <Image
-                src={art.src}
-                alt={art.alt}
-                preload={i < 2}
-                placeholder="blur"
-                sizes="(min-width: 1024px) 240px, (min-width: 640px) 33vw, 50vw"
-                className="aspect-[3/4] w-full rounded-lg bg-emerald-50 object-contain shadow-sm"
-              />
-              <figcaption className="mt-2 text-center text-sm">
-                {art.title}
-              </figcaption>
-            </figure>
-          </li>
-        ))}
-      </ul>
+      {/* The grid. Click any piece to see it full size. */}
+      <FolioGallery artworks={artworks} />
     </section>
   );
 }

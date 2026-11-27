@@ -27,7 +27,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${notoSans.variable} ${spicyRice.variable}`}>
+    // [scrollbar-gutter:stable] always saves room for the scrollbar, so
+    // pages that scroll (like Folio) don't shift sideways compared with
+    // pages that don't.
+    <html
+      lang="en"
+      className={`${notoSans.variable} ${spicyRice.variable} [scrollbar-gutter:stable]`}
+    >
       {/* The page scrolls normally (smoother on phones than a fixed-height
           scroll box). <main> stretches to fill at least the whole screen. */}
       <body className="flex min-h-dvh flex-col antialiased">
