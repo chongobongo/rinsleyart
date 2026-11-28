@@ -45,8 +45,8 @@ export default function AboutPage() {
       </h1>
 
       {/* mx-auto centers the paragraph block; text-center centers the lines */}
-      <p className="mx-auto mt-8 max-w-prose text-center text-base sm:text-lg">
-        This page can tell everyone a little bit about yourself.
+      <p className="mx-auto mt-8 max-w-prose text-center text-base sm:text-2xl">
+        Rinsley is an aspiring artist. She uses reference material and observation of life as inspiration for her work. Rinsley's art expresses her feelings and her interpretation of the world around her. She has liked to make art since she the day she was born.
       </p>
     </section>
   );
