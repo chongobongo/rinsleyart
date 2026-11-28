@@ -5,8 +5,7 @@ import Filigree from "@/components/Filigree";
 
 export default function HomePage() {
   return (
-    // Fat rounded border around the whole welcome section
-    <section className="flex flex-col items-center rounded-3xl border-8 border-emerald-950 px-5 py-8 text-center sm:px-10 sm:py-12">
+    <section className="flex flex-col items-center text-center">
       {/* One h1, with the filigree lines on each side of the words.
           The lines hide on phones, where the words need the full width. */}
       <h1 className="flex w-full items-center gap-4 text-3xl sm:gap-6 sm:text-5xl">
@@ -14,8 +13,15 @@ export default function HomePage() {
           <Filigree className="h-8 w-16 shrink-0 sm:h-10 sm:w-20" />
           <span className="h-0.5 flex-1 bg-black" />
         </span>
+        {/* On phones each part is its own line:
+              Hello! Welcome / to / rinsleyart.com!
+            From tablet width up (sm:inline) they flow as one sentence. */}
         <span className="flex-auto">
-          <span className="mr-4">Hello!</span>Welcome to rinsleyart.com!
+          <span className="block whitespace-nowrap sm:inline">
+            <span className="mr-4">Hello!</span>Welcome
+          </span>{" "}
+          <span className="block sm:inline">to</span>{" "}
+          <span className="block sm:inline">rinsleyart.com!</span>
         </span>
         <span aria-hidden="true" className="hidden flex-1 items-center sm:flex">
           <span className="h-0.5 flex-1 bg-black" />
