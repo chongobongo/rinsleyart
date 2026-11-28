@@ -44,11 +44,6 @@ const artworks: Artwork[] = [
   },
   {
     src: rin6,
-    title: "Centipede Stairwell",
-    alt: "Ink drawing of centipedes crawling through a stairwell",
-  },
-  {
-    src: rin7,
     title: "Charcoal Still Life",
     alt: "Charcoal drawing of a dark vase beside draped cloth",
   },
