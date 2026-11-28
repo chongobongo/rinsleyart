@@ -28,14 +28,23 @@ export default function HomePage() {
           <Filigree className="h-8 w-16 shrink-0 -scale-x-100 sm:h-10 sm:w-20" />
         </span>
       </h1>
-      <p className="mt-6 max-w-prose text-base sm:text-lg">
-        Right now, this is just an easy place to catalog
-        and show your work. As you grow, your site will grow.
-        As you learn about the tools you need for success,
-        they will be added. As your tastes become more sophisticated,
-        your &quot;site-style&quot; can change with that too.
+      {/* Each sentence starts on its own line (block), with a little
+          space between them (space-y-3). A long sentence can still wrap
+          onto a second line on narrow screens. */}
+      <p id="paragraph" className="mt-6 max-w-prose space-y-3 text-base sm:text-2xl">
+        <span className="block">
+          Right now, this is just an easy place to catalog and show your work.
+        </span>
+        <span className="block">As you grow, your site will grow.</span>
+        <span className="block">
+          As you learn about the tools you need for success, they will be added.
+        </span>
+        <span className="block">
+          As your tastes become more sophisticated, your website-style can
+          change with that too.
+        </span>
       </p>
-      <p className="mt-4">... It&apos;s your piece of digital space to do as you wish.</p>
+      <p className="mt-4 text-2xl">... It&apos;s your piece of digital space to do as you wish.</p>
     </section>
   );
 }
