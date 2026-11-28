@@ -11,7 +11,7 @@ export default function Home() {
       <h1
         className="flex flex-col items-center gap-2 lg:gap-4">
         <span className="text-4xl sm:text-6xl lg:text-8xl">Happy Birthday,</span>
-        <span className="text-6xl sm:text-8xl lg:text-9xl">Rinsley!</span>
+        <span className="text-6xl sm:text-8xl lg:text-9xl mt-4">Rinsley!</span>
       </h1>
 
           <Link href="/pages">
