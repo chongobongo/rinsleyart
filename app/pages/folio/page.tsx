@@ -9,8 +9,8 @@ import rin2 from "@/images/rin-2.jpg";
 import rin3 from "@/images/rin-3.jpg";
 import rin4 from "@/images/rin-4.jpg";
 import rin5 from "@/images/rin-5.jpg";
-import rin6 from "@/images/rin-6.jpg";
 import rin7 from "@/images/rin-7.jpg";
+import rin8 from "@/images/rin-8.jpg";
 
 // Add new artwork here — the grid and the full-size viewer pick it up
 // automatically.
@@ -43,9 +43,14 @@ const artworks: Artwork[] = [
     alt: "Pencil drawing of a bird-headed figure in a top hat and long dress",
   },
   {
-    src: rin6,
+    src: rin7,
     title: "Charcoal Still Life",
     alt: "Charcoal drawing of a dark vase beside draped cloth",
+  },
+  {
+    src: rin8,
+    title: "Quiet Portrait",
+    alt: "Pencil portrait of a girl with long hair and closed eyes",
   },
 ];
 
